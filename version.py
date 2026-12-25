@@ -1,7 +1,7 @@
 import os
 
 APP_NAME = "مطاحن الراعبي"
-APP_VERSION = "2.0.0"
+APP_VERSION = "2.0.1"
 DEVELOPER_NAME = "أحمد عبد الملك"
 CLIENT_NAME = "محمد عبد الملك"
 GITHUB_REPO = "engenerahmed99/alraabi-mill"

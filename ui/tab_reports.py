@@ -367,16 +367,16 @@ class ReportsTab(QWidget):
         self.btn_edit_period.setStyleSheet(
             "background-color: #1D4ED8; color: #FFFFFF; font-weight: bold; padding: 7px 16px; border-radius: 4px;"
         )
-        self.btn_delete_period = QPushButton("مسح فترة محددة")
-        self.btn_delete_period.setStyleSheet(
-            "background-color: #B91C1C; color: #FFFFFF; font-weight: bold; padding: 7px 16px; border-radius: 4px;"
-        )
+        # self.btn_delete_period = QPushButton("مسح فترة محددة")
+        # self.btn_delete_period.setStyleSheet(
+        #     "background-color: #B91C1C; color: #FFFFFF; font-weight: bold; padding: 7px 16px; border-radius: 4px;"
+        # )
         self.btn_delete_all_periods = QPushButton("مسح الكل")
         self.btn_delete_all_periods.setStyleSheet(
             "background-color: #7F1D1D; color: #FFFFFF; font-weight: bold; padding: 7px 16px; border-radius: 4px;"
         )
         actions_bar.addWidget(self.btn_edit_period)
-        actions_bar.addWidget(self.btn_delete_period)
+        # actions_bar.addWidget(self.btn_delete_period)
         actions_bar.addWidget(self.btn_delete_all_periods)
         actions_bar.addStretch()
         t_lay.addLayout(actions_bar)
@@ -505,7 +505,7 @@ class ReportsTab(QWidget):
 
         # أزرار تعديل ومسح الفترات
         self.btn_edit_period.clicked.connect(self._edit_selected_period)
-        self.btn_delete_period.clicked.connect(self._delete_selected_period)
+        # self.btn_delete_period.clicked.connect(self._delete_selected_period)
         self.btn_delete_all_periods.clicked.connect(self._delete_all_periods)
 
         self.btn_open_report.clicked.connect(self._open_selected_report)

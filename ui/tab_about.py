@@ -220,7 +220,7 @@ class AboutTab(QWidget):
 
     APP_NAME = "نظام مطاحن الراعبي"
     APP_SUBTITLE = "منظومة متكاملة لإدارة التشغيل اليومي، أصناف الدقيق، التقارير المالية، والنسخ الاحتياطي الآمن"
-    APP_VERSION = "الإصدار 2.0"
+    APP_VERSION = "الإصدار 2.0.1"
     CLIENT_NAME = "محمد عبد الملك"
     DEVELOPER_NAME = "أحمد عبد الملك"
     DEFAULT_LOGO_REL_PATH = Path("./assest") / "logo.png"
